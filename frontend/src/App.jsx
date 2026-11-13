@@ -20,7 +20,7 @@ export default function App() {
   return (
     <>
       <nav className="nav">
-        <div className="brand">🏢 <div><h1>PropFix</h1><small>Commercial Property Maintenance</small></div></div>
+        <div className="brand"><span className="logo">PF</span><div><h1>PropFix</h1><small>Commercial property maintenance</small></div></div>
         <div className="tabs">{TABS.map(([id, label]) => <button key={id} className={tab === id ? 'active' : ''} onClick={() => setTab(id)}>{label}</button>)}</div>
       </nav>
       <main>

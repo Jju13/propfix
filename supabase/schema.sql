@@ -1,6 +1,6 @@
 -- PropFix v2 schema. Run in Supabase SQL Editor.
 -- WARNING: uncomment the next line only if you want to delete the OLD tickets table and its data.
--- drop table if exists public.tickets;
+drop table if exists public.tickets;
 
 create extension if not exists pgcrypto;
 
